@@ -3,44 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Página Pessoal</title>
+    <meta name="description" content="Autobiografia interativa de Rafael Barros Borges - estudante de Sistemas da Informação, apaixonado por código e videogames.">
+    <title>Rafael Barros Borges — Dev &amp; Gamer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <header>
-        <h1>Rafael Barros Borges</h1>
-        <p>Curso: Sistemas da Informação</p>
-    </header>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <nav class="navbar">
+        <a href="#hero" class="brand">
+            <span class="brand-bracket">&lt;</span>RB<span class="brand-bracket">/&gt;</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#code">Código</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#likes">Gostos</a></li>
+            <li><a href="#future">Futuro</a></li>
+        </ul>
+    </nav>
 
     <main>
-        <section>
-            <h2>Introdução</h2>
-            <p>Sou Rafael, tenho 28 anos, moro em Lauro de Freitas, já tenho alguma experiência em programação apesar de ter que ir lembrando, parece um quebra-cabeça hahaha.</p>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">// autobiografia.exe</p>
+                <h1>
+                    <span class="line">Rafael</span>
+                    <span class="line gradient">Barros Borges</span>
+                </h1>
+                <p class="tagline">
+                    Estudante de <strong>Sistemas da Informação</strong> &middot;
+                    Programador em construção &middot;
+                    Gamer dedicado
+                </p>
+                <div class="hero-cta">
+                    <a href="#about" class="btn-primary">Conhecer minha história</a>
+                    <a href="https://github.com/RaafaBorges" target="_blank" rel="noopener" class="btn-ghost">GitHub ↗</a>
+                </div>
+                <div class="hero-meta">
+                    <div><span>📍</span> Lauro de Freitas, BA</div>
+                    <div><span>🎂</span> 28 anos</div>
+                    <div><span>🎮</span> LoL &amp; Pokémon</div>
+                </div>
+            </div>
+            <div class="scroll-hint">
+                <span></span>
+                <p>scroll</p>
+            </div>
         </section>
 
-        <section>
-            <h2>Hobbies</h2>
-            <p>Adoro jogar League of Legends e Pokémon.</p>
+        <section id="about" class="section">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2>Sobre mim</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass">
+                    <h3>Olá, eu sou o Rafael 👋</h3>
+                    <p>
+                        Tenho 28 anos e moro em <strong>Lauro de Freitas</strong>.
+                        Já tive contato com programação antes, então hoje sinto que estou
+                        montando um <em>quebra-cabeça</em>: as peças estão na cabeça, é só
+                        encontrar onde encaixam de novo.
+                    </p>
+                    <p>
+                        Sou daquele tipo que prefere o conforto de casa, um bom jogo,
+                        um anime na tela e o teclado por perto. Tranquilidade, café e
+                        código — combinação perfeita.
+                    </p>
+                </div>
+                <div class="stats">
+                    <div class="stat glass">
+                        <span class="stat-value">28</span>
+                        <span class="stat-label">anos</span>
+                    </div>
+                    <div class="stat glass">
+                        <span class="stat-value">∞</span>
+                        <span class="stat-label">horas em LoL</span>
+                    </div>
+                    <div class="stat glass">
+                        <span class="stat-value">151+</span>
+                        <span class="stat-label">Pokémon na memória</span>
+                    </div>
+                    <div class="stat glass">
+                        <span class="stat-value">1</span>
+                        <span class="stat-label">objetivo: voltar a amar código</span>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>Gostos e Desgostos</h2>
-            <h3>O que eu gosto:</h3>
-            <p>Pokémon, comer besteira, assistir anime.</p>
-            
-            <h3>O que eu não gosto:</h3>
-            <p>Sair de casa.</p>
+        <section id="code" class="section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2>Código &amp; Curiosidade</h2>
+            </div>
+            <div class="code-wrapper">
+                <div class="code-block glass">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-title">rafael.ts</span>
+                    </div>
+<pre><code><span class="kw">const</span> <span class="var">rafael</span> = {
+  <span class="prop">nome</span>: <span class="str">"Rafael Barros Borges"</span>,
+  <span class="prop">curso</span>: <span class="str">"Sistemas da Informação"</span>,
+  <span class="prop">cidade</span>: <span class="str">"Lauro de Freitas"</span>,
+  <span class="prop">stack</span>: [<span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JS"</span>, <span class="str">"???"</span>],
+  <span class="prop">modo</span>: <span class="str">"reaprendendo"</span>,
+  <span class="prop">objetivo</span>: () =&gt; <span class="str">"reacender a paixão por programar"</span>
+};</code></pre>
+                </div>
+                <div class="code-side">
+                    <p>
+                        Programar, pra mim, sempre teve um cheiro de descoberta. Cada
+                        função que volta a funcionar é uma pequena vitória. A faculdade
+                        é o empurrão que eu precisava pra organizar o caos e
+                        <strong>voltar a construir coisas</strong>.
+                    </p>
+                    <ul class="bullets">
+                        <li>Aprender errando — e rir disso depois</li>
+                        <li>Resolver bugs é quase um boss fight</li>
+                        <li>Stack Overflow é amigo, não muleta</li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>Expectativas para o Curso</h2>
-            <p>Espero reaprender algumas coisas e também readquirir o amor pela programação.</p>
+        <section id="games" class="section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>Modo Gamer</h2>
+            </div>
+            <div class="games-grid">
+                <article class="game-card glass">
+                    <div class="game-icon" data-icon="lol">⚔️</div>
+                    <h3>League of Legends</h3>
+                    <p>
+                        Estratégia, reflexo e aquela última partida que vira cinco.
+                        Onde aprendi mais sobre paciência (e impaciência) do que
+                        gostaria de admitir.
+                    </p>
+                    <span class="tag">main hobby</span>
+                </article>
+                <article class="game-card glass">
+                    <div class="game-icon" data-icon="poke">🔴</div>
+                    <h3>Pokémon</h3>
+                    <p>
+                        Coleciono memórias desde a infância. Cada região é uma viagem,
+                        cada lendário uma história. Se tem Pokémon, tem coração.
+                    </p>
+                    <span class="tag">paixão eterna</span>
+                </article>
+                <article class="game-card glass">
+                    <div class="game-icon" data-icon="anime">📺</div>
+                    <h3>Anime nas Horas Vagas</h3>
+                    <p>
+                        Quando não estou jogando ou estudando, é provável que tenha
+                        um anime rodando ao lado. Trilha sonora oficial dos meus dias.
+                    </p>
+                    <span class="tag">vibe diária</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="likes" class="section">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2>Gostos &amp; Desgostos</h2>
+            </div>
+            <div class="likes-grid">
+                <div class="likes-card glass like">
+                    <h3>+ O que eu curto</h3>
+                    <ul>
+                        <li>Pokémon (sempre)</li>
+                        <li>Comer besteira sem culpa</li>
+                        <li>Assistir anime até tarde</li>
+                        <li>Resolver um bug difícil</li>
+                        <li>Silêncio do quarto às 2h da manhã</li>
+                    </ul>
+                </div>
+                <div class="likes-card glass dislike">
+                    <h3>− O que eu não curto</h3>
+                    <ul>
+                        <li>Sair de casa sem motivo</li>
+                        <li>Filas, multidões e barulho à toa</li>
+                        <li>Código sem comentário em projeto antigo</li>
+                        <li>Quando o LoL trava no final da partida</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="future" class="section">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2>Expectativas pro curso</h2>
+            </div>
+            <div class="future glass">
+                <p class="quote">
+                    “Espero <strong>reaprender</strong> algumas coisas e, principalmente,
+                    <strong>readquirir o amor pela programação</strong>. Que cada linha de
+                    código volte a ser uma pequena conquista.”
+                </p>
+                <p class="quote-by">— Rafael, no começo de mais uma jornada</p>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>GitHub: <a href="https://github.com/RaafaBorges" target="_blank">RaafaBorges</a></p>
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>Feito com <span class="heart">♥</span>, Three.js e muito café.</p>
+            <p>
+                GitHub:
+                <a href="https://github.com/RaafaBorges" target="_blank" rel="noopener">
+                    @RaafaBorges
+                </a>
+            </p>
+        </div>
     </footer>
 
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+        }
+    }
+    </script>
+    <script type="module" src="main.js"></script>
 </body>
 </html>
